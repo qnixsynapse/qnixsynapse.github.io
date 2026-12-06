@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akarshan Biswas</title>
+<meta name="description" content="Akarshan Biswas — ML systems, local LLM inference, agent harnesses.">
+<meta name="theme-color" content="#0e1116">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Akarshan Biswas">
+<meta property="og:description" content="ML systems, local LLM inference, agent harnesses.">
+<meta property="og:url" content="https://qnixsynapse.github.io/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@akarshan_biswas">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+<nav>
+  <a class="logo" href="#"><span class="caret">❯</span> akarshan</a>
+  <ul>
+    <li><a href="#projects">projects</a></li>
+    <li><a href="#interests">interests</a></li>
+    <li><a href="#blog">blog</a></li>
+    <li><a href="https://github.com/qnixsynapse">github</a></li>
+  </ul>
+</nav>
+
+<header class="hero">
+  <h1><span class="caret">❯</span> Akarshan Biswas</h1>
+  <p class="tag">I build and tinker with ML systems — local LLM inference, agent harnesses, and the memory architectures that make small hardware do big things.</p>
+  <div class="meta">
+    <span>Arch Linux</span><span>Intel Arc</span><span>llama.cpp</span><span>C++</span>
+  </div>
+</header>
+
+<section class="about" id="about">
+  <h2>about</h2>
+  <p>Former senior software engineer at Menlo Research, where I managed inference stacks and maintained <a href="https://github.com/janhq/jan" style="color:var(--accent);text-decoration:none">Jan</a>, the open-source local AI assistant. These days I spend my time on the lower levels of the ML pipeline: quantized models on consumer GPUs, Vulkan/ggml patches, KV-cache memory hierarchies, and agent harnesses that feel less robotic.</p>
+  <p class="dim">Most of what I make ends up public on GitHub. The long game: AI models that retain memory between sessions and learn online, solving real-world problems efficiently. In the meantime I care about where inference meets hardware — memory ceilings, bandwidth walls, and the scheduling choices in between.</p>
+</section>
+
+<section id="projects">
+  <h2>projects</h2>
+
+  <div class="item">
+    <div class="title-row">
+      <a class="name" href="https://github.com/qnixsynapse/ciel">ciel</a>
+      <span class="lang">C++20</span>
+    </div>
+    <div class="desc">Agent harness for local llama-server: TUI, streaming tool calls, long-term memory with scheduled "dreaming" consolidation.</div>
+  </div>
+
+  <div class="item">
+    <div class="title-row">
+      <a class="name" href="https://github.com/janhq/jan">Jan</a>
+      <span class="lang">Open source</span>
+    </div>
+    <div class="desc">Open-source AI chatbot that runs models locally. Maintained during my time at Menlo Research.</div>
+  </div>
+
+  <div class="item">
+    <div class="title-row">
+      <a class="name" href="https://github.com/qnixsynapse/llama.cpp">llama.cpp</a>
+      <span class="lang">C/C++</span>
+    </div>
+    <div class="desc">A fork running a 56B MoE on 8 GB of VRAM: PLE/ngram embedding cache work, SLRU read-path patch, partial GPU offload. Also contributes upstream — <a href="https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr+author%3Aqnixsynapse">45 merged PRs</a> in ggml-org/llama.cpp: SYCL kernels, backend fixes, server features.</div>
+  </div>
+
+  <div class="item">
+    <div class="title-row">
+      <a class="name" href="https://github.com/qnixsynapse/Xe1_ggml_patches">Xe1_ggml_patches</a>
+      <span class="lang">C++</span>
+    </div>
+    <div class="desc">Vulkan patches for ggml: Intel Xe1 (Arc A-series) support and tuning, MoE cache fixes.</div>
+  </div>
+
+  <div class="item">
+    <div class="title-row">
+      <a class="name" href="https://github.com/qnixsynapse/GGUF_TOOLS">GGUF_TOOLS</a>
+      <span class="lang">Python</span>
+    </div>
+    <div class="desc">Tools for inspecting, editing and comparing GGUF files.</div>
+  </div>
+
+  <div class="item">
+    <div class="title-row">
+      <a class="name" href="https://github.com/qnixsynapse/linux-intel-arc-thermal-support">linux-intel-arc-thermal-support</a>
+      <span class="lang">C</span>
+    </div>
+    <div class="desc">Linux thermal metrics support for Intel Arc GPUs.</div>
+  </div>
+</section>
+
+<section id="interests">
+  <h2>interests</h2>
+  <div class="chips">
+    <span class="chip">local LLM inference</span>
+    <span class="chip">per-token memory routing</span>
+    <span class="chip">hybrid attention / SSMs</span>
+    <span class="chip">KV-cache hierarchies</span>
+    <span class="chip">Vulkan &amp; ggml</span>
+    <span class="chip">quantization</span>
+    <span class="chip">agent harnesses</span>
+    <span class="chip">online learning</span>
+    <span class="chip">continual memory</span>
+    <span class="chip">Arch Linux</span>
+  </div>
+</section>
+
+<section id="blog">
+  <h2>blog</h2>
+  <div class="blog-note">
+    <span class="caret">❯</span> posts coming soon — notes on local inference, memory architectures, and the occasional rabbit hole.<br>
+    <a href="index.html">← back to main page</a>
+  </div>
+</section>
+
+<footer>
+  <span>© 2026 Akarshan Biswas</span>
+  <span class="socials">
+    <a href="https://github.com/qnixsynapse">github</a><span class="dot">·</span><a href="https://x.com/akarshan_biswas">x</a><span class="dot">·</span><a href="https://www.linkedin.com/in/qnixsynapse/">linkedin</a><span class="dot">·</span><a href="https://www.threads.com/@qnixsynapse">threads</a>
+  </span>
+</footer>
+
+</div>
+</body>
+</html>
