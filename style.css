@@ -144,3 +144,6 @@ footer .dot { color: var(--line); }
 
 .item .desc a { color: var(--accent); text-decoration: none; }
 .item .desc a:hover { text-decoration: underline; }
+
+.about p a { color: var(--accent); text-decoration: none; }
+.about p a:hover { text-decoration: underline; }
